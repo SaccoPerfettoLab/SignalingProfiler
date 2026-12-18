@@ -11,7 +11,7 @@ combine_footprint_and_phosphoscore(footprint_output, phosphoscore_df, analysis)
 
 \item{phosphoscore_df}{A dataframe containing inferred protein activity from the **PhosphoScore phosphosite-based** method.}
 
-\item{analysis}{A string specifying the analysis type (`"tfea"` for transcription factor enrichment or `"ksea"` for kinase enrichment).}
+\item{analysis}{A string specifying the analysis type (`"tfea"` for transcription factor enrichment or `"ksea"` for kinase and phosphatase enrichment).}
 }
 \value{
 A dataframe containing:
