@@ -7,7 +7,7 @@ Description: SignalingProfiler integrates transcriptomics, proteomics,
   networks connecting perturbed proteins to cellular functions (phenotypes).
   It provides methods to infer proteins' and phenotypes activities from omics 
   dataand connect them in a sign-coherent network.
-Version: 0.99.0
+Version: 0.99.1
 Authors@R: c(
     person(given = "Veronica", 
            family = "Venafra",
@@ -30,7 +30,7 @@ Depends: R (>= 4.4.0)
 License: GPL-3
 Encoding: UTF-8
 LazyData: false
-RoxygenNote: 7.3.2
+RoxygenNote: 7.3.3
 BugReports: https://github.com/SaccoPerfettoLab/SignalingProfiler/issues
 VignetteBuilder: knitr
 Imports:
@@ -60,4 +60,3 @@ Suggests:
     rmarkdown,
     BiocStyle
 biocViews: NetworkInference, GeneExpression, Proteomics, Epigenetics, Transcriptomics, Transcription, GeneRegulation, Annotation, DifferentialExpression, Network
-
